@@ -1,1 +1,1 @@
-![Customer Login](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/f0a8f90bf20141627e632bfd50a02a995c8e4d50/src/main/java/images/CustomerLogin.PNG)
+![Customer Details](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/f0a8f90bf20141627e632bfd50a02a995c8e4d50/src/main/java/images/CustomerDetails.jpg)![Customer Login](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/f0a8f90bf20141627e632bfd50a02a995c8e4d50/src/main/java/images/CustomerLogin.PNG)
