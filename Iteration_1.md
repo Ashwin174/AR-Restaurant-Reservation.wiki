@@ -1,1 +1,2 @@
-![Employee Detail](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/f0a8f90bf20141627e632bfd50a02a995c8e4d50/src/main/java/images/CustomerDetails.jpg)
+![Employee Login](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/f0a8f90bf20141627e632bfd50a02a995c8e4d50/src/main/java/images/EmployeeLogin.PNG)
+![Employee Detail](https://github.com/Ashwin174/AR-RestaurantReservation/blob/f0a8f90bf20141627e632bfd50a02a995c8e4d50/src/main/java/images/CustomerDetails.jpg)
