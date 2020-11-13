@@ -43,4 +43,5 @@ gap                        50&              3           50%*3=5hrs     Keep cont
 
 4.Risk of Omission caused by the communicaton gap
          Probability = 50%
-         impact = hih
+         impact = high
+         RE = 50% * 10 hrs= 5hr
