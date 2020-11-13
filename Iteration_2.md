@@ -4,7 +4,7 @@
 
 [Use Case Diagram](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/a9831f168491a93fa4f69fda5dd10042e19f2e08/src/main/java/images/UseCaseDiagram.PNG)
 
-[Documentation]
+[Documentation]()
 
 [Risk Document](Risk Probability Impact RE RMMM
 
