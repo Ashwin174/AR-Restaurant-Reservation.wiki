@@ -6,7 +6,7 @@
 
 [Use Case Diagram](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/a9831f168491a93fa4f69fda5dd10042e19f2e08/src/main/java/images/UseCaseDiagram.PNG)
 
-![demo](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument2.PNG  https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument1.PNG)
+[demo](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument2.PNG  https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument1.PNG)
 [Risk Document](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument2.PNG)
 
 (https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument1.PNG)
