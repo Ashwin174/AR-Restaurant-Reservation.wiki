@@ -7,7 +7,8 @@
 [Use Case Diagram](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/a9831f168491a93fa4f69fda5dd10042e19f2e08/src/main/java/images/UseCaseDiagram.PNG)
 
 
-[Risk Document](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument2.PNG,https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument2.PNG)
+[Risk Document](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument2.PNG)
+(https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/753e56061fbd83952d9e1116991425b5ab627890/src/main/java/images/RiskDocument1.PNG)
 
 **# Documentation**
 (In my Restaurant reservation system project, the customer can reserve the restaurant for any date. For that, the customer has to sign up to the system using the mail id and password. If the customer is new, then he has to register in the system. Once the login into the system he can reserve the seat with his details. He can also edit his details in the main page if he wants to change.
