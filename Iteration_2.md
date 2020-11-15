@@ -9,7 +9,7 @@
 For the employee also, he/she has to register the system and login with his email id and password. For employee, he can view the list that the total number of customers already reserved and how many are pending. Employee can confirm the reservation depending on the availability of seats. If in any case any of the customer cancelled the reservation employee can delete the reservation from the list
 )
 
-**# Risk Document** Risk Probability Impact RE RMMM
+**# Risk Document**(https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/7216f53dacbc0b54bccc65eec6aa98059873535b/src/main/java/images/RiskDocument.PNG) Risk Probability Impact RE RMMM
 
 One of us drop the 50% 2 50%*20 = 10hrs Each member gets Course a clear idea. They should divide the work.
 
