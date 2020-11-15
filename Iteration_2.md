@@ -29,4 +29,4 @@ Risk of omission caused by communication gap between member Probability - 50% im
 
 [Risk Document]((https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/7216f53dacbc0b54bccc65eec6aa98059873535b/src/main/java/images/RiskDocument.PNG))
 
-[Risk Document]https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/7216f53dacbc0b54bccc65eec6aa98059873535b/src/main/java/images/RiskDocument.PNG
+[Risk Document]((https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/7216f53dacbc0b54bccc65eec6aa98059873535b/src/main/java/images/RiskDocument.PNG))
