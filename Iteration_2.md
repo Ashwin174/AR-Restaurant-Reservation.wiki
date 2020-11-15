@@ -26,3 +26,5 @@ All the class cancelled because of Covid 19 probability - 100% impact - high RE 
 Chance of team member getting Covid 19 Probability - 30% impact - high' RE - 30% *25 hrs = 7.5
 
 Risk of omission caused by communication gap between member Probability - 50% impact - 2 RE - 50% * 10hrs =5hrs)
+
+![Risk Document]((https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/7216f53dacbc0b54bccc65eec6aa98059873535b/src/main/java/images/RiskDocument.PNG))
