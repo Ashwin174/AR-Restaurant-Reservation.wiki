@@ -1,1 +1,1 @@
-Manual Black Boz Tesxting
+Manual Black Boz Texting
