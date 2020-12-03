@@ -1,7 +1,9 @@
+# Black Box Table
+
 |Test Name                          |Description                                                                                         |Expected Output               
                                                                 |Tested By                          |Date/Time                            |Pass /fail |
 
-|:--------------------------------|:-----------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|:----------------------------------|:------------------------------------|:----------:|-----------:|
+|:--------------------------------|:-----------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|:----------------------------------|:------------------------------------|:----------:|
 |Customer Registration and Login  |Customer input valid user name and  password to get authentication and then it takes to the main page | Testing processed and customer is good to register and login                | Ashwin                            |November-11-2020                     | Pass |
 
 |Employee Registration and Login  |Employee input valid user name and password to get authentication and then it takes to the main page  | Testing processed and customer is good to register and login                | Ashwin                            |November-11-2020                     | Pass |
