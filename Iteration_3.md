@@ -24,3 +24,6 @@
 | Enhancement | Data Refactoring | Employee can view the list of reservation based on the reservation time of each customer  | Ashwin| 3 hrs |
 | Corrections | Data Refactoring | Every time Customer has to confirm the payment then only it will appear in the paid list of the employee part. | Ashwin| 2 hrs |
 | Corrections | Architectural Refactoring |Customer can delete the reservation by themselves and when the do so, it should be notified by the employee  | Ashwin| 4 hrs |
+
+# Major Updations in the future
+  Currently we are working to add more features and ideas to the project so that in the upcoming years we would be able to develop our project to a higher level so that it will meet all the requirements of the client. Some of the features that we are planning is that, customer would get the notification of the current status of the seats available reservation and customer can select the available tables.
