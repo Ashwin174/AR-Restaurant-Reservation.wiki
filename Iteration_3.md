@@ -10,3 +10,13 @@
 | Make Payment by Employee | Employee will make payment for the customer and can view whether customer has paid or not in the list | Test successfully and predicted output received | Ashwin | November-23-2020  | Pass |
 | payment Confirmation by Customer | Customer can confirm the payment and can see the previously paid bills | Test successfully and predicted output received | Ashwin | November-25-2020  | Pass |
 
+
+# Software Support Model
+
+| Support Category | Refactoring Category | Item Description | Identified By |  Hours Estimation | 
+| -------- | -------- | ------- | -------- | -------- | 
+| Corrections | Data Refactoring | Every time Customer has to confirm the payment then only it will appear in the paid list in the employee part  | Ashwin| 2 hrs | 
+| Adaptions | Data Refactoring | Customer should wait for the response from the employee to know whether they got reservation. There is no other option  | Ashwin| 3 hrs |
+| Enhancement | Code Refactoring | For the payment section, transaction through the card can be developed  | Ashwin| 3 hrs |
+| Enhancement | Architectural Refactoring | For the regular customer we can give any special offers or discount | Ashwin| 3 hrs |
+| Enhancement | Code Refactoring | Special Deals in the restaurant should be make available to the customer   | Ashwin| 2 hrs |
