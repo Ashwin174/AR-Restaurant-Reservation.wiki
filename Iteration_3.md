@@ -20,3 +20,5 @@
 | Enhancement | Code Refactoring | For the payment section, transaction through the card can be developed  | Ashwin| 3 hrs |
 | Enhancement | Architectural Refactoring | For the regular customer we can give any special offers or discount | Ashwin| 3 hrs |
 | Enhancement | Code Refactoring | Special Deals in the restaurant should be make available to the customer   | Ashwin| 2 hrs |
+| Adaption | Code Refactoring | Customer can check for the availability of seats   | Ashwin| 3 hrs |
+| Adaption | Code Refactoring |Customer will get the notification when the seat is free  | Ashwin| 4 hrs |
