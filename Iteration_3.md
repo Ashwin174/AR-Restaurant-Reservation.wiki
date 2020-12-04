@@ -15,10 +15,13 @@
 
 | Support Category | Refactoring Category | Item Description | Identified By |  Hours Estimation | 
 | -------- | -------- | ------- | -------- | -------- | 
-| Corrections | Data Refactoring | Every time Customer has to confirm the payment then only it will appear in the paid list in the employee part  | Ashwin| 2 hrs | 
+ 
 | Adaptions | Data Refactoring | Customer should wait for the response from the employee to know whether they got reservation. There is no other option  | Ashwin| 3 hrs |
 | Enhancement | Code Refactoring | For the payment section, transaction through the card can be developed  | Ashwin| 3 hrs |
 | Enhancement | Architectural Refactoring | For the regular customer we can give any special offers or discount | Ashwin| 3 hrs |
-| Enhancement | Code Refactoring | Special Deals in the restaurant should be make available to the customer   | Ashwin| 2 hrs |
 | Adaption | Code Refactoring | Customer can check for the availability of seats   | Ashwin| 3 hrs |
+| Enhancement | Code Refactoring | Special Deals in the restaurant should be make available to the customer   | Ashwin| 2 hrs |
 | Adaption | Code Refactoring |Customer will get the notification when the seat is free  | Ashwin| 4 hrs |
+| Enhancement | Data Refactoring |Employee can view the list of reservation based on the reservation time of each customer  | Ashwin| 3 hrs |
+| Corrections | Data Refactoring | Every time Customer has to confirm the payment then only it will appear in the paid list of the employee part.  | Ashwin| 2 hrs |
+| Corrections | Architectural Refactoring |Customer can delete the reservation by themselves and when the do so, it should be notified by the employee  | Ashwin| 4 hrs |
