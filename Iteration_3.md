@@ -1,5 +1,5 @@
-# Black Box Table
-
+[# Black Box Table]
+(
 | Test Name  | Description | Expected Output | Tested By |  Date/time | Pass /fail | 
 | -------- | -------- | ------- | -------- | -------- | ---------- |
 | Customer Registration and Login | Customer input valid user name and  password to get authentication and then it takes to the main page | Testing processed and customer is good to register and login | Ashwin | November-03-2020 | Pass |
@@ -10,3 +10,4 @@
 | Make Payment by Employee | Employee will make payment for the customer and can view whether customer has paid or not in the list | Test successfully and predicted output received | Ashwin | November-23-2020  | Pass |
 | payment Confirmation by Customer | Customer can confirm the payment and can see the previously paid bills | Test successfully and predicted output received | Ashwin | November-25-2020  | Pass |
 
+)
