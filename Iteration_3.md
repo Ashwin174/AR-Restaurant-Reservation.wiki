@@ -1,5 +1,7 @@
 [User case Diagram for Iteration 3](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/1223f221d7ce9f5083ba373e613c27d1f031796d/src/main/java/images/iteration3.png)
 
+[Iteration 3 Features ](https://github.com/Ashwin174/AR-Restaurant-Reservation/blob/1223f221d7ce9f5083ba373e613c27d1f031796d/src/main/java/images/Iteration3Feature.PNG)
+
 # Black Box Table
 
 | Test Name  | Description | Expected Output | Tested By |  Date/time | Pass /fail | 
